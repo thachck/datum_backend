@@ -7,6 +7,7 @@ gem "puma"
 gem "tzinfo-data"
 gem "bootsnap", require: false
 gem "rack-cors"
+gem "graphql"
 
 group :development, :test do
   gem "debug", require: "debug/prelude"
