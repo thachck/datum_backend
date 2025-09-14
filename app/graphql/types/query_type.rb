@@ -20,7 +20,9 @@ module Types
 
     description "The query root of this schema"
 
-    field :gridview, resolver: Resolvers::GridViewResolver
+    field :gridView, resolver: Resolvers::GridViewResolver
     field :grid, resolver: Resolvers::GridResolver
+    field :defaultGridView, resolver: Resolvers::GetDefaultGridViewResolver
+    field :gridViews, resolver: Resolvers::ViewListOrderedResolver
   end
 end
